@@ -1,8 +1,6 @@
 # youtube-thumbnail-api-extractor
 Picknar is a streamlined, free YouTube thumbnail downloader that prioritizes speed and simplicity. It allows you to instantly extract high-quality thumbnails from both standard videos and Shorts, supporting resolutions up to HD and 4K.
 
-# YouTube Thumbnail API Extractor
-
 This repository contains a simple JavaScript-based thumbnail extractor for YouTube videos.
 
 It supports multiple URL formats including:
@@ -35,7 +33,7 @@ Generated thumbnails:
 
 A fully designed web tool version is available here:
 
-👉 https://picknar.com/
+👉 [YouTube Thumbnail Extractor](https://picknar.com/)
 
 ## 💡 Use Cases
 
